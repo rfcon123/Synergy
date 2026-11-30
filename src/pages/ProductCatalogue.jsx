@@ -7,6 +7,7 @@ import StyledButton from "../components/StyledButton";
 const catalogueLinks = [
   { name: "6-8GHz Digital Noise Source Product Specifications", link: "/pdfs/6-8GHz Digital Noise Source Product Specifications.pdf" },
   { name: "Coaxial Switches ST-10926", link: "/pdfs/Coaxial Switches ST-10926.pdf" },
+  
 { name: "3Way, 4Way Power Splitter 617-4200MHz", link: "/pdfs/Component/3Way, 4Way Power Splitter 617-4200MHz.pdf" },
 { name: "Directional Couplers 600-4200MHz", link: "/pdfs/Component/Directional Couplers 600-4200MHz.pdf" },
 { name: "Directional Couplers 600-4200MHz-II", link: "/pdfs/Component/Directional Couplers 600-4200MHz-II.pdf" },
@@ -32,6 +33,9 @@ const catalogueLinks = [
 { name: "ST32-WFB Seamless Waveguide", link: "/pdfs/Datasheet2/ST32-WFB Seamless Waveguide.pdf" },
 { name: "SYNERGY TELECOM PVT LTD Antenna_typeA-Specification", link: "/pdfs/Datasheet2/SYNERGY TELECOM PVT LTD Antenna_typeA-Specification.pdf" },
 { name: "WFB32-ST-Seamless Waveguide", link: "/pdfs/Datasheet2/WFB32-ST-Seamless Waveguide.pdf" },
+
+{ name: "Waveguide E-bend ST-159WEB80PPA", link: "/pdfs/Datasheet2/Waveguide E-bend ST-159WEB80PPA.pdf" },
+
 
 
 
