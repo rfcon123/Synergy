@@ -596,7 +596,7 @@ const productsLocalData = [
   { name: "SWRMETER", slug: "SWRMETER", image: SWRMETER },
   { name: "HF ANTENNA SWITCH", slug: "HF-ANTENNA-SWITCH", image: HFANTENNASWITCH },
 
-
+  { name: "tushar", slug: "tushar", image: "https://ik.imagekit.io/rfcon123/Showroom/10W%20N%20M%20DUMMY%20LOAD.jpg" },
 
 
 
