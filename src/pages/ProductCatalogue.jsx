@@ -17,7 +17,6 @@ const catalogueLinks = [
 { name: "PE300-12-RF Cables (Sub 6 GHz)", link: "/pdfs/Datasheet3/PE300-12-RF Cables (Sub 6 GHz).pdf" },
 { name: "PE3C0666-12-RF Cables (mmWave) 5 Meter, male to male, Phase Stable Cable, 2.92 mm, with conduit", link: "/pdfs/Datasheet3/PE3C0666-12-RF Cables (mmWave) 5 Meter, male to male, Phase Stable Cable, 2.92 mm, with conduit.pdf" },
 { name: "PEWAN090-15SF- Horn Antenna", link: "/pdfs/Datasheet3/PEWAN090-15SF- Horn Antenna.pdf" },
-{ name: "SANDY2009", link: "/pdfs/Datasheet3/SANDY2009.pdf" },
 { name: "ST CABLE", link: "/pdfs/Datasheet3/ST CABLE.pdf" },
 { name: "ST-2000-6000-120_V1.0", link: "/pdfs/Datasheet3/ST-2000-6000-120_V1.0.pdf" },
 { name: "ST-2612-01206", link: "/pdfs/Datasheet3/ST-2612-01206.pdf" },
