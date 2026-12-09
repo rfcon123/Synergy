@@ -7,6 +7,24 @@ import StyledButton from "../components/StyledButton";
 const catalogueLinks = [
   { name: "6-8GHz Digital Noise Source Product Specifications", link: "/pdfs/6-8GHz Digital Noise Source Product Specifications.pdf" },
   { name: "Coaxial Switches ST-10926", link: "/pdfs/Coaxial Switches ST-10926.pdf" },
+
+
+{ name: "Digital Noise Source Product Specifications", link: "/pdfs/Datasheet3/Digital Noise Source Product Specifications.pdf" },
+{ name: "EV1HMC1113LP5-Demodulator", link: "/pdfs/Datasheet3/EV1HMC1113LP5-Demodulator.pdf" },
+{ name: "Omnidirectional Antenna", link: "/pdfs/Datasheet3/Omnidirectional Antenna.pdf" },
+{ name: "PE20DV006-Power Divider (4 Way)", link: "/pdfs/Datasheet3/PE20DV006-Power Divider (4 Way).pdf" },
+{ name: "PE2CP1155-Hybrid Couplers", link: "/pdfs/Datasheet3/PE2CP1155-Hybrid Couplers.pdf" },
+{ name: "PE300-12-RF Cables (Sub 6 GHz)", link: "/pdfs/Datasheet3/PE300-12-RF Cables (Sub 6 GHz).pdf" },
+{ name: "PE3C0666-12-RF Cables (mmWave) 5 Meter, male to male, Phase Stable Cable, 2.92 mm, with conduit", link: "/pdfs/Datasheet3/PE3C0666-12-RF Cables (mmWave) 5 Meter, male to male, Phase Stable Cable, 2.92 mm, with conduit.pdf" },
+{ name: "PEWAN090-15SF- Horn Antenna", link: "/pdfs/Datasheet3/PEWAN090-15SF- Horn Antenna.pdf" },
+{ name: "SANDY2009", link: "/pdfs/Datasheet3/SANDY2009.pdf" },
+{ name: "ST CABLE", link: "/pdfs/Datasheet3/ST CABLE.pdf" },
+{ name: "ST-2000-6000-120_V1.0", link: "/pdfs/Datasheet3/ST-2000-6000-120_V1.0.pdf" },
+{ name: "ST-2612-01206", link: "/pdfs/Datasheet3/ST-2612-01206.pdf" },
+{ name: "ST-300-3000-100_V1.0", link: "/pdfs/Datasheet3/ST-300-3000-100_V1.0.pdf" },
+{ name: "ST-S1805Y-1880M-N3", link: "/pdfs/Datasheet3/ST-S1805Y-1880M-N3.pdf" },
+{ name: "TL-90SHAS15", link: "/pdfs/Datasheet3/TL-90SHAS15.pdf" },
+{ name: "Waveguide Flexible & Twistable", link: "/pdfs/Datasheet3/Waveguide Flexible & Twistable.pdf" },
   
 { name: "3Way, 4Way Power Splitter 617-4200MHz", link: "/pdfs/Component/3Way, 4Way Power Splitter 617-4200MHz.pdf" },
 { name: "Directional Couplers 600-4200MHz", link: "/pdfs/Component/Directional Couplers 600-4200MHz.pdf" },
