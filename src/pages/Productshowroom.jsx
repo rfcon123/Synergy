@@ -617,42 +617,12 @@ const productsLocalData = [
   { name: "STOREMACHINE60", slug: "storemachine60", image: STOREMACHINE60 },
   { name: "SWRMETER", slug: "SWRMETER", image: SWRMETER },
   { name: "HF ANTENNA SWITCH", slug: "HF-ANTENNA-SWITCH", image: HFANTENNASWITCH },
-<<<<<<< HEAD
-
-  { name: "tushar", slug: "tushar", image: "https://ik.imagekit.io/rfcon123/Showroom/10W%20N%20M%20DUMMY%20LOAD.jpg" },
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-=======
   { name: "SPECTRUM ANALYZER HP 8560A 50Hz-2.9GHz-II", slug: "SPECTRUM-ANALYZER-HP-8560A-50Hz-2.9GHz-II", image: SpectrumAnalyzerHP8560A50Hz29GHzII },
   { name: "SPECTRUM ANALYZER MS710E 100KHz-23GHz-II", slug: "SPECTRUM-ANALYZER-MS710E-100KHz-23GHz-II", image: SpectrumAnalyzerMS710E100KHz23GHzII },
   { name: "SPECTRUM ANALYZER MS710E 100KHz-23GHz-III", slug: "SPECTRUM-ANALYZER-MS710E-100KHz-23GHz-III", image: SpectrumAnalyzerMS710E100KHz23GHzIII },
   { name: "SPECTRUM ANALYZER MS710E 100KHz-23GHz-V", slug: "SPECTRUM-ANALYZER-MS710E-100KHz-23GHz-V", image: SpectrumAnalyzerMS710E100KHz23GHzV },
   { name: "SPECTRUM ANALYZER MS710E 100KHz-23GHz", slug: "SPECTRUM-ANALYZER-MS710E-100KHz-23GHz", image: SpectrumAnalyzerMS710E100KHz23GHz },
   { name: "SPECTRUM ANALYZER RS FSEM 1079-8500 20Hz-26.5GHz-II", slug: "SPECTRUM-ANALYZER-RS-FSEM-1079-8500-20Hz-26.5GHz-II", image: SpectrumAnalyzerRSFSEM1079850020Hz265GHzII },
-  
-  
->>>>>>> dc4308e2fce29478e64b8c4980beeaca89fc88b7
-
-
-
-
-
 ].map(product => ({
   ...product,
   slug: product.slug || product.name.toLowerCase().replace(/\s+/g, '-').replace(/[^\w-]+/g, '')
