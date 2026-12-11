@@ -5,7 +5,272 @@ import { FiFileText } from "react-icons/fi";
 import StyledButton from "../components/StyledButton";
 
 const catalogueLinks = [
-  { name: "ST-Antenna Catalog", link: "/pdfs/ST- Antenna Catalog.pdf" },
+  { name: "6-8GHz Digital Noise Source Product Specifications", link: "/pdfs/6-8GHz Digital Noise Source Product Specifications.pdf" },
+  { name: "Coaxial Switches ST-10926", link: "/pdfs/Coaxial Switches ST-10926.pdf" },
+  { name: "SY27MAST_TRIPODS", link: "/pdfs/Datasheet3/SY27MAST_TRIPODS.pdf" },
+
+
+
+{ name: "Digital Noise Source Product Specifications", link: "/pdfs/Datasheet3/Digital Noise Source Product Specifications.pdf" },
+{ name: "EV1HMC1113LP5-Demodulator", link: "/pdfs/Datasheet3/EV1HMC1113LP5-Demodulator.pdf" },
+{ name: "Omnidirectional Antenna", link: "/pdfs/Datasheet3/Omnidirectional Antenna.pdf" },
+{ name: "PE20DV006-Power Divider (4 Way)", link: "/pdfs/Datasheet3/PE20DV006-Power Divider (4 Way).pdf" },
+{ name: "PE2CP1155-Hybrid Couplers", link: "/pdfs/Datasheet3/PE2CP1155-Hybrid Couplers.pdf" },
+{ name: "PE300-12-RF Cables (Sub 6 GHz)", link: "/pdfs/Datasheet3/PE300-12-RF Cables (Sub 6 GHz).pdf" },
+{ name: "PE3C0666-12-RF Cables (mmWave) 5 Meter, male to male, Phase Stable Cable, 2.92 mm, with conduit", link: "/pdfs/Datasheet3/PE3C0666-12-RF Cables (mmWave) 5 Meter, male to male, Phase Stable Cable, 2.92 mm, with conduit.pdf" },
+{ name: "PEWAN090-15SF- Horn Antenna", link: "/pdfs/Datasheet3/PEWAN090-15SF- Horn Antenna.pdf" },
+{ name: "ST CABLE", link: "/pdfs/Datasheet3/ST CABLE.pdf" },
+{ name: "ST-2000-6000-120_V1.0", link: "/pdfs/Datasheet3/ST-2000-6000-120_V1.0.pdf" },
+{ name: "ST-2612-01206", link: "/pdfs/Datasheet3/ST-2612-01206.pdf" },
+{ name: "ST-300-3000-100_V1.0", link: "/pdfs/Datasheet3/ST-300-3000-100_V1.0.pdf" },
+{ name: "ST-S1805Y-1880M-N3", link: "/pdfs/Datasheet3/ST-S1805Y-1880M-N3.pdf" },
+{ name: "TL-90SHAS15", link: "/pdfs/Datasheet3/TL-90SHAS15.pdf" },
+{ name: "Waveguide Flexible & Twistable", link: "/pdfs/Datasheet3/Waveguide Flexible & Twistable.pdf" },
+  
+{ name: "3Way, 4Way Power Splitter 617-4200MHz", link: "/pdfs/Component/3Way, 4Way Power Splitter 617-4200MHz.pdf" },
+{ name: "Directional Couplers 600-4200MHz", link: "/pdfs/Component/Directional Couplers 600-4200MHz.pdf" },
+{ name: "Directional Couplers 600-4200MHz-II", link: "/pdfs/Component/Directional Couplers 600-4200MHz-II.pdf" },
+{ name: "Hybrid Combiner 698-3800MHz", link: "/pdfs/Component/Hybrid Combiner 698-3800MHz.pdf" },
+{ name: "Power Splitter 617-4200MHz", link: "/pdfs/Component/Power Splitter 617-4200MHz.pdf" },
+
+{ name: "300W ST-BUC", link: "/pdfs/Datasheet2/300W ST-BUC.pdf" },
+{ name: "Broadband High Power Amplifier Module (SSPA)", link: "/pdfs/Datasheet2/Broadband High Power Amplifier Module (SSPA).pdf" },
+{ name: "Coaxial Circulator 2.0 ~ 6.0GHz", link: "/pdfs/Datasheet2/Coaxial Circulator 2.0 ~ 6.0GHz.pdf" },
+{ name: "ENGINEERING SPECIFICATION - 2", link: "/pdfs/Datasheet2/ENGINEERING SPECIFICATION - 2.pdf" },
+{ name: "ENGINEERING SPECIFICATION - 3", link: "/pdfs/Datasheet2/ENGINEERING SPECIFICATION - 3.pdf" },
+{ name: "ENGINEERING SPECIFICATION-1", link: "/pdfs/Datasheet2/ENGINEERING SPECIFICATION-1.pdf" },
+{ name: "Flexible Seamless Waveguide", link: "/pdfs/Datasheet2/Flexible Seamless Waveguide.pdf" },
+{ name: "Foldable HF Manpack Whip Ant-ULBH-034A", link: "/pdfs/Datasheet2/Foldable HF Manpack Whip Ant-ULBH-034A.pdf" },
+{ name: "MIX-0222-03_EN", link: "/pdfs/Datasheet2/MIX-0222-03_EN.pdf" },
+{ name: "PATCH Antenna List", link: "/pdfs/Datasheet2/PATCH Antenna List.pdf" },
+{ name: "Portable Emergency Light with AC Genset", link: "/pdfs/Datasheet2/Portable Emergency Light with AC Genset.pdf" },
+{ name: "ST Series – ST250W BUC", link: "/pdfs/Datasheet2/ST Series – ST250W BUC.pdf" },
+{ name: "ST- ANTENNA", link: "/pdfs/Datasheet2/ST- ANTENNA.pdf" },
+{ name: "ST-4T-3338R", link: "/pdfs/Datasheet2/ST-4T-3338R.pdf" },
+{ name: "ST-C2000SY6000M-S", link: "/pdfs/Datasheet2/ST-C2000SY6000M-S.pdf" },
+{ name: "ST-C30SY200M-S", link: "/pdfs/Datasheet2/ST-C30SY200M-S.pdf" },
+{ name: "ST32-WFB Seamless Waveguide", link: "/pdfs/Datasheet2/ST32-WFB Seamless Waveguide.pdf" },
+{ name: "SYNERGY TELECOM PVT LTD Antenna_typeA-Specification", link: "/pdfs/Datasheet2/SYNERGY TELECOM PVT LTD Antenna_typeA-Specification.pdf" },
+{ name: "WFB32-ST-Seamless Waveguide", link: "/pdfs/Datasheet2/WFB32-ST-Seamless Waveguide.pdf" },
+
+{ name: "Waveguide E-bend ST-159WEB80PPA", link: "/pdfs/Datasheet2/Waveguide E-bend ST-159WEB80PPA.pdf" },
+
+
+
+
+{ name: "20-500MHz Simulation direction diagram", link: "/pdfs/Component/data 1/20-500MHz Simulation direction diagram.pdf" },
+{ name: "2000M-8000MHz Biconical Antenna", link: "/pdfs/Component/data 1/2000M-8000MHz Biconical Antenna.pdf" },
+{ name: "30MHz-3000MH Diconical Antenna", link: "/pdfs/Component/data 1/30MHz-3000MH Diconical Antenna.pdf" },
+{ name: "Antenna technical parameter-7530-6000MHz", link: "/pdfs/Component/data 1/Antenna technical parameter-7530-6000MHz.pdf" },
+{ name: "Antenna technical parameter-antenna 1350-9500MHz", link: "/pdfs/Component/data 1/Antenna technical parameter-antenna 1350-9500MHz.pdf" },
+{ name: "BROAD BAND HORN ANTENNA", link: "/pdfs/Component/data 1/BROAD BAND HORN ANTENNA.pdf" },
+{ name: "clamp for 1-14 radiating cable", link: "/pdfs/Component/data 1/clamp for 1-14 radiating cable.pdf" },
+{ name: "Folded dipole", link: "/pdfs/Component/data 1/Folded dipole.pdf" },
+{ name: "GAIN HORN ANTENNA", link: "/pdfs/Component/data 1/GAIN HORN ANTENNA.pdf" },
+{ name: "GPS&BD Active Antenna", link: "/pdfs/Component/data 1/GPS&BD Active Antenna.pdf" },
+{ name: "HIGH EFFICIENCY 5KW FM", link: "/pdfs/Component/data 1/HIGH EFFICIENCY 5KW FM.pdf" },
+{ name: "ST-2. 1000W", link: "/pdfs/Component/data 1/ST-2. 1000W.pdf" },
+{ name: "ST-518D-5000W Digital TV Transmitter", link: "/pdfs/Component/data 1/ST-518D-5000W Digital TV Transmitter.pdf" },
+{ name: "ST-618F-5000W FM Transmitter(19inch)", link: "/pdfs/Component/data 1/ST-618F-5000W FM Transmitter(19inch).pdf" },
+{ name: "ST-A5 Airborne Low-Altitude Surveillance", link: "/pdfs/Component/data 1/ST-A5 Airborne Low-Altitude Surveillance.pdf" },
+{ name: "ST5-S Variable Attenuator", link: "/pdfs/Component/data 1/ST5-S Variable Attenuator.pdf" },
+{ name: "SY-2310-5000W FM Transmitter", link: "/pdfs/Component/data 1/SY-2310-5000W FM Transmitter.pdf" },
+{ name: "Technical proposal of Pneumatic Telescopic Mast CM.5811.H_4AGT - with tripod  - Synergy Telecom India", link: "/pdfs/Component/data 1/Technical proposal of Pneumatic Telescopic Mast CM.5811.H_4AGT - with tripod  - Synergy Telecom India.pdf" },
+{ name: "test report", link: "/pdfs/Component/data 1/test report.pdf" },
+{ name: "Waveguide Termination ST", link: "/pdfs/Component/data 1/Waveguide Termination ST.pdf" },
+
+
+
+
+{ name: "12dBi_698-2700MHz X pol 12dB6i 5 °Directional Outdoor Antenna", link: "/pdfs/antennas/12dBi_698-2700MHz X pol 12dB6i 5 °Directional Outdoor Antenna.pdf" },
+{ name: "4.3-10 connectors_22mm_Torque_Wrench", link: "/pdfs/antennas/4.3-10 connectors_22mm_Torque_Wrench.pdf" },
+{ name: "4dBi_380-3800MHz dual port MI MO Indoor Omni Antenna", link: "/pdfs/antennas/4dBi_380-3800MHz dual port MI MO Indoor Omni Antenna.pdf" },
+{ name: "4dBi_698-3800MHz Omni Indoor Ceiling Antenna", link: "/pdfs/antennas/4dBi_698-3800MHz Omni Indoor Ceiling Antenna.pdf" },
+{ name: "4dBi_698-4000MHz Ultra thin Sli m Omni Antenna", link: "/pdfs/antennas/4dBi_698-4000MHz Ultra thin Sli m Omni Antenna.pdf" },
+{ name: "5dBi 698-3800MHz Outdoor Omni Antenna", link: "/pdfs/antennas/5dBi 698-3800MHz Outdoor Omni Antenna.pdf" },
+{ name: "5dBi_380-2700MHz Omni Indoor Ceiling Antenna", link: "/pdfs/antennas/5dBi_380-2700MHz Omni Indoor Ceiling Antenna.pdf" },
+{ name: "5dBi_380-3800MHz Omni Indoor Ceiling Antenna", link: "/pdfs/antennas/5dBi_380-3800MHz Omni Indoor Ceiling Antenna.pdf" },
+{ name: "5dBi_4_Ports_Omni_Ceiling_Antenna_698_3800MHz", link: "/pdfs/antennas/5dBi_4_Ports_Omni_Ceiling_Antenna_698_3800MHz.pdf" },
+{ name: "5dBi_698-2700MHz Omni Indoor Ceiling Antenna", link: "/pdfs/antennas/5dBi_698-2700MHz Omni Indoor Ceiling Antenna.pdf" },
+{ name: "698-2700MHz X pol 13.5-15 dBi 20°Directional Antenna", link: "/pdfs/antennas/698-2700MHz X pol 13.5-15 dBi 20°Directional Antenna.pdf" },
+{ name: "6dBi_2400-2500_5150-5850MHz Four portsWiFiomni Antenna", link: "/pdfs/antennas/6dBi_2400-2500_5150-5850MHz Four portsWiFiomni Antenna.pdf" },
+{ name: "8dBi_380-2700MHz DirectionalWallMount Antenna", link: "/pdfs/antennas/8dBi_380-2700MHz DirectionalWallMount Antenna.pdf" },
+{ name: "8dBi_380-3800MHz DirectionalWallMount Antenna", link: "/pdfs/antennas/8dBi_380-3800MHz DirectionalWallMount Antenna.pdf" },
+{ name: "8dBi_698-2700MHz Directional IndoorWallMount Antenna", link: "/pdfs/antennas/8dBi_698-2700MHz Directional IndoorWallMount Antenna.pdf" },
+{ name: "8dBi_698-2700MHz X pol 8dBi65 °Directional Outdoor Antenna", link: "/pdfs/antennas/8dBi_698-2700MHz X pol 8dBi65 °Directional Outdoor Antenna.pdf" },
+{ name: "8dBi_698-3800MHz Directional IndoorWallMount Antenna", link: "/pdfs/antennas/8dBi_698-3800MHz Directional IndoorWallMount Antenna.pdf" },
+{ name: "9dBi_698-2700MHz Log Periodic Antenna", link: "/pdfs/antennas/9dBi_698-2700MHz Log Periodic Antenna.pdf" },
+{ name: "U_Clamp_for_Omni_Antenna", link: "/pdfs/antennas/U_Clamp_for_Omni_Antenna.pdf" },
+
+
+  { name: "Dual-polarized horn antenna-2-4GHz", link: "/pdfs/Dual-polarized horn antenna-2-4GHz.pdf" },
+  { name: "N(M)–N(F) DC-11G18G ADAPTER", link: "/pdfs/N(M)–N(F) DC-11G18G ADAPTER.pdf" },
+  { name: "SMA(M) –SMA(F) DC-1118GHz ADAPTERS", link: "/pdfs/SMA(M) –SMA(F) DC-1118GHz ADAPTERS.pdf" },
+  { name: "ST-SY-26L cable", link: "/pdfs/ST-SY-26L cable.pdf" },
+  { name: "50 W CW Broadband Power Amplifier Module", link: "/pdfs/50 W CW Broadband Power Amplifier Module.pdf" },
+  { name: "50W_PA_2.4GHz-5GHz_Specification", link: "/pdfs/50W_PA_2.4GHz-5GHz_Specification.pdf" },
+  { name: "50W_PA_5GHz-8GHz_Specification", link: "/pdfs/50W_PA_5GHz-8GHz_Specification.pdf" },
+  { name: "Antenna Product Microwave Antenna Specifications", link: "/pdfs/Antenna Product Microwave Antenna Specifications.pdf" },
+  { name: "Coaxial Mechanical Switch DC-18GHz", link: "/pdfs/Coaxial Mechanical Switch DC-18GHz.pdf" },
+  { name: "SMA-SMP-ST", link: "/pdfs/SMA-SMP-ST.pdf" },
+  { name: "ST-MIMO6", link: "/pdfs/ST-MIMO6.pdf" },
+  { name: "ST1000-60-6-B-N(F,F)", link: "/pdfs/ST1000-60-6-B-N(F,F).pdf" },
+
+  { name: "100W, 28V, 4400-5000MHz GaN RF Power Amplifier Demo", link: "/pdfs/Datasheet1/100W, 28V, 4400-5000MHz GaN RF Power Amplifier Demo.pdf" },
+{ name: "12X-RJ45-2000mm(M12 X编码 8P 公 转 RJ45_2M)", link: "/pdfs/Datasheet1/12X-RJ45-2000mm(M12 X编码 8P 公 转 RJ45_2M).pdf" },
+{ name: "5W, 28V, 30-3500MHz GaN RF Transistor", link: "/pdfs/Datasheet1/5W, 28V, 30-3500MHz GaN RF Transistor.pdf" },
+{ name: "Broadwall Directional Coupler 2", link: "/pdfs/Datasheet1/Broadwall Directional Coupler 2.PDF" },
+{ name: "Broadwall Directional Coupler", link: "/pdfs/Datasheet1/Broadwall Directional Coupler.PDF" },
+{ name: "LAAD for HFCL", link: "/pdfs/Datasheet1/LAAD for HFCL.pdf" },
+{ name: "SMP-ST", link: "/pdfs/Datasheet1/SMP-ST.pdf" },
+{ name: "ST Technologies_Antenna", link: "/pdfs/Datasheet1/ST Technologies_Antenna.pdf" },
+{ name: "ST-0740-100W-INf-S-130", link: "/pdfs/Datasheet1/ST-0740-100W-INf-S-130.pdf" },
+{ name: "ST-0740-100W-ONf-S-150", link: "/pdfs/Datasheet1/ST-0740-100W-ONf-S-150.pdf" },
+{ name: "ST-0740-IN2-R-150", link: "/pdfs/Datasheet1/ST-0740-IN2-R-150.pdf" },
+{ name: "ST-0740-ON3-R-150", link: "/pdfs/Datasheet1/ST-0740-ON3-R-150.pdf" },
+{ name: "ST-0740-ON4-R-150", link: "/pdfs/Datasheet1/ST-0740-ON4-R-150.pdf" },
+{ name: "ST-1009 Datasheet V1.0", link: "/pdfs/Datasheet1/ST-1009 Datasheet V1.0.pdf" },
+{ name: "ST-100W-ONf-S-150", link: "/pdfs/Datasheet1/ST-100W-ONf-S-150.pdf" },
+{ name: "ST-1015 Demo Test Report", link: "/pdfs/Datasheet1/ST-1015 Demo Test Report.pdf" },
+{ name: "ST-1020 Demo Test Report", link: "/pdfs/Datasheet1/ST-1020 Demo Test Report.pdf" },
+{ name: "ST-1021 Demo Test Report", link: "/pdfs/Datasheet1/ST-1021 Demo Test Report.pdf" },
+{ name: "ST-1056 Demo Test Report", link: "/pdfs/Datasheet1/ST-1056 Demo Test Report.pdf" },
+{ name: "ST-1057 Demo Test Report", link: "/pdfs/Datasheet1/ST-1057 Demo Test Report.pdf" },
+{ name: "ST-1058 Demo Test Report", link: "/pdfs/Datasheet1/ST-1058 Demo Test Report.pdf" },
+{ name: "ST-1085 Datasheet V1.2", link: "/pdfs/Datasheet1/ST-1085 Datasheet V1.2.pdf" },
+{ name: "ST-1091 Datasheet V1.0", link: "/pdfs/Datasheet1/ST-1091 Datasheet V1.0.pdf" },
+{ name: "ST-110-10-18G-ST-11-1-18G Type N Manual Attenuators", link: "/pdfs/Datasheet1/ST-110-10-18G-ST-11-1-18G Type N Manual Attenuators.pdf" },
+{ name: "ST-1201 Demo Test Report", link: "/pdfs/Datasheet1/ST-1201 Demo Test Report.pdf" },
+{ name: "ST-1526 Datasheet V1.0", link: "/pdfs/Datasheet1/ST-1526 Datasheet V1.0.pdf" },
+{ name: "ST-2x1-0740-200W-ON-130", link: "/pdfs/Datasheet1/ST-2x1-0740-200W-ON-130.pdf" },
+{ name: "ST-2x2-0740-IN-150", link: "/pdfs/Datasheet1/ST-2x2-0740-IN-150.pdf" },
+{ name: "ST-4x4-0740-ON-150", link: "/pdfs/Datasheet1/ST-4x4-0740-ON-150.pdf" },
+{ name: "ST-80PSA0NR", link: "/pdfs/Datasheet1/ST-80PSA0NR.PDF" },
+{ name: "ST-DC-0740-INX", link: "/pdfs/Datasheet1/ST-DC-0740-INX.pdf" },
+{ name: "ST-DRHA5ST2", link: "/pdfs/Datasheet1/ST-DRHA5ST2.pdf" },
+{ name: "ST-G10U_UHF MOBILE BASE STATION", link: "/pdfs/Datasheet1/ST-G10U_UHF MOBILE BASE STATION.pdf" },
+{ name: "ST-G3U_UHF ANALOG HANDHELD", link: "/pdfs/Datasheet1/ST-G3U_UHF ANALOG HANDHELD.pdf" },
+{ name: "ST-G5U_UHF ANALOG HANDHELD", link: "/pdfs/Datasheet1/ST-G5U_UHF ANALOG HANDHELD.pdf" },
+{ name: "ST-RJ45-2000mm", link: "/pdfs/Datasheet1/ST-RJ45-2000mm.pdf" },
+{ name: "ST-SY-1.25G-20AD", link: "/pdfs/Datasheet1/ST-SY-1.25G-20AD.pdf" },
+{ name: "ST520PSASR", link: "/pdfs/Datasheet1/ST520PSASR.PDF" },
+{ name: "Standard Gain Horn Antenna ST159HA20+N", link: "/pdfs/Datasheet1/Standard Gain Horn Antenna ST159HA20+N.pdf" },
+{ name: "Standard Gain Horn Antenna ST187HA5", link: "/pdfs/Datasheet1/Standard Gain Horn Antenna ST187HA5.pdf" },
+{ name: "Standard Gain Horn Antenna ST340HA", link: "/pdfs/Datasheet1/Standard Gain Horn Antenna ST340HA.pdf" },
+{ name: "STDRHA5SM", link: "/pdfs/Datasheet1/STDRHA5SM.PDF" },
+{ name: "STSY-1.25G-20D", link: "/pdfs/Datasheet1/STSY-1.25G-20D.pdf" },
+{ name: "SY-VHF_50WN", link: "/pdfs/Datasheet1/SY-VHF_50WN.pdf" },
+{ name: "TBD-SFP+-ZR-49^TBD-SFP+-ZR-55", link: "/pdfs/Datasheet1/TBD-SFP+-ZR-49^TBD-SFP+-ZR-55.pdf" },
+{ name: "TOP-BIDI-SFP+-ER-33", link: "/pdfs/Datasheet1/TOP-BIDI-SFP+-ER-33.pdf" },
+{ name: "TOP-BIDI-SFP+-LH-27", link: "/pdfs/Datasheet1/TOP-BIDI-SFP+-LH-27.pdf" },
+{ name: "TOP-QSFP+-40G-ER4 40km", link: "/pdfs/Datasheet1/TOP-QSFP+-40G-ER4 40km.pdf" },
+{ name: "TSFP+-10G-LR", link: "/pdfs/Datasheet1/TSFP+-10G-LR.pdf" },
+{ name: "WAVE GUIDE", link: "/pdfs/Datasheet1/WAVE GUIDE.pdf" },
+{ name: "Waveguide E-Bend- ST-10082026SY", link: "/pdfs/Datasheet1/Waveguide E-Bend- ST-10082026SY.PDF" },
+{ name: "Waveguide Twist -ST-261008SY", link: "/pdfs/Datasheet1/Waveguide Twist -ST-261008SY.PDF" },
+
+
+
+
+  { name: "12-18GHz Digital Noise Source Product Specifications", link: "/pdfs/12-18GHz Digital Noise Source Product Specifications.pdf" },
+  { name: "10–13 GHz Digital Noise Source Product Specifications", link: "/pdfs/10–13 GHz Digital Noise Source Product Specifications.pdf" },
+  { name: "BROADBAND LOW NOISE AMPLIFIER SPECIFICATION", link: "/pdfs/BROADBAND LOW NOISE AMPLIFIER SPECIFICATION.pdf" },
+  { name: "BROADBAND LOW NOISE AMPLIFIER", link: "/pdfs/BROADBAND LOW NOISE AMPLIFIER.pdf" },
+  { name: "Digital Noise Source Product Specifications", link: "/pdfs/Digital Noise Source Product Specifications.pdf" },
+  { name: "End-Launch Waveguide to Coaxial Adapter-ST-07269SY", link: "/pdfs/End-Launch Waveguide to Coaxial Adapter-ST-07269SY.pdf" },
+  { name: "End-launch Waveguide to Coaxial Adapter-ST-092607SY", link: "/pdfs/End-launch Waveguide to Coaxial Adapter-ST-092607SY.pdf" },
+  { name: "Low Noise Amplifier", link: "/pdfs/Low Noise Amplifier.pdf" },
+  { name: "SMA-SMP", link: "/pdfs/SMA-SMP.pdf" },
+  { name: "SMP-ST", link: "/pdfs/SMP-ST.pdf" },
+  { name: "Specification for 6-12GHz Broadband High Power Amplifier", link: "/pdfs/Specification for 6-12GHz Broadband High Power Amplifier.pdf" },
+  { name: "ST PRODUCTS", link: "/pdfs/ST PRODUCTS.pdf" },
+  { name: "ST-200-1800-100_V1.0", link: "/pdfs/ST-200-1800-100_V1.0.pdf" },
+  { name: "ST-300-3000-100_V1.0", link: "/pdfs/ST-300-3000-100_V1.0.pdf" },
+  { name: "ST-900 Radio Modem Data Sheet", link: "/pdfs/ST-900 Radio Modem Data Sheet.pdf" },
+  { name: "ST-1000-6000-50_V1.0", link: "/pdfs/ST-1000-6000-50_V1.0.pdf" },
+  { name: "ST-2000-6000-120_V1.0", link: "/pdfs/ST-2000-6000-120_V1.0.pdf" },
+  { name: "ST-6000-18000-100_V1.0 Data sheet", link: "/pdfs/ST-6000-18000-100_V1.0 Data sheet.pdf" },
+  { name: "Waveguide High Power Fixed Attenuator ST-26789SY", link: "/pdfs/Waveguide High Power Fixed Attenuator ST-26789SY.pdf" },
+  { name: "Waveguide High Power Fixed Attenuator ST-072725SY", link: "/pdfs/Waveguide High Power Fixed Attenuator ST-072725SY.pdf" },
+  
+
+  { name: "50W UHF 8 cavity duplexer N female", link: "/pdfs/50W UHF 8 cavity duplexer N female.pdf" },
+  { name: "BROAD BAND POWER AMPLIFIER", link: "/pdfs/BROAD BAND POWER AMPLIFIER.pdf" },
+  { name: "Double-Ridged Horn Antenna ST-08180DRHA10Ng", link: "/pdfs/Double-Ridged Horn Antenna ST-08180DRHA10N.pdf" },
+  { name: "Double-Ridged Horn Antenna ST-10180DRHA10NK", link: "/pdfs/Double-Ridged Horn Antenna ST-10180DRHA10NK.pdf" },
+  { name: "Double-Ridged Horn Antenna ST-10180DRHA10SK", link: "/pdfs/Double-Ridged Horn Antenna ST-10180DRHA10SK.pdf" },
+  { name: "Double-Ridged Horn Antenna ST-40400DRHA15KZJ", link: "/pdfs/Double-Ridged Horn Antenna ST-40400DRHA15KZJ.pdf" },
+  { name: "Double-Ridged Horn Antenna ST-180400DRHA16K", link: "/pdfs/Double-Ridged Horn Antenna ST-180400DRHA16K.pdf" },
+  { name: "Low Loss Phase Stable Cable", link: "/pdfs/Low Loss Phase Stable Cable.pdf" },
+  { name: "SMA-BMA-1", link: "/pdfs/SMA-BMA-1.pdf" },
+  { name: "ST-Series Semi-Flexible Cable", link: "/pdfs/ST-Series Semi-Flexible Cable.pdf" },
+  { name: "Ultra Low Loss Phase Stable Cable", link: "/pdfs/Ultra Low Loss Phase Stable Cable.pdf" },
+
+
+
+
+
+  { name: "Coaxial fixed attenuator ST1000-60", link: "/pdfs/Coaxial fixed attenuator ST1000-60.pdf" },
+  { name: "16-1 ST-BT-X-N Bias Tee", link: "/pdfs/16-1 ST-BT-X-N Bias Tee.pdf" },
+  { name: "CALIBRATION KIT-OPENS Model ST-3.5-18 50Ω", link: "/pdfs/CALIBRATION KIT-OPENS Model ST-3.5-18 50Ω.pdf" },
+  { name: "CALIBRATION KIT-SHORTS Model ST-3.5-18", link: "/pdfs/CALIBRATION KIT-SHORTS Model ST-3.5-18.pdf" },
+  { name: "Coaxial fixed attenuator ST1000-60", link: "/pdfs/Coaxial fixed attenuator ST1000-60.pdf" },
+  { name: "COAXIAL FIXED ATTENUATORS Model 2.92ST1-40-KFKS", link: "/pdfs/COAXIAL FIXED ATTENUATORS Model 2.92ST1-40-KFKS.pdf" },
+  { name: "COAXIAL FIXED ATTENUATORS Model 2.92ST1-40", link: "/pdfs/COAXIAL FIXED ATTENUATORS Model 2.92ST1-40.pdf" },
+  { name: "COAXIAL FIXED ATTENUATORS Model 2.92ST2-26.5", link: "/pdfs/COAXIAL FIXED ATTENUATORS Model 2.92ST2-26.5.pdf" },
+  { name: "COAXIAL FIXED ATTENUATORS Model 2.92ST2-40", link: "/pdfs/COAXIAL FIXED ATTENUATORS Model 2.92ST2-40.pdf" },
+  { name: "COAXIAL FIXED ATTENUATORS Model 2.92ST5-26.5", link: "/pdfs/COAXIAL FIXED ATTENUATORS Model 2.92ST5-26.5.pdf" },
+  { name: "COAXIAL FIXED ATTENUATORS Model 2.92ST5", link: "/pdfs/COAXIAL FIXED ATTENUATORS Model 2.92ST5.pdf" },
+  { name: "COAXIAL FIXED ATTENUATORS Model 2.92ST100-26.5", link: "/pdfs/COAXIAL FIXED ATTENUATORS Model 2.92ST100-26.5.pdf" },
+  { name: "COAXIAL FIXED ATTENUATORS-Model2.92ST10", link: "/pdfs/COAXIAL FIXED ATTENUATORS-Model2.92ST10.pdf" },
+  { name: "SMA-SMP-ST-F3", link: "/pdfs/SMA-SMP-ST-F3.pdf" },
+  { name: "SMP-ST-6.45-1", link: "/pdfs/SMP-ST-6.45-1.pdf" },
+  { name: "SMP-ST-HD03G", link: "/pdfs/SMP-ST-HD03G.pdf" },
+  { name: "ST-8770S40", link: "/pdfs/ST-8770S40.pdf" },
+  { name: "ST-85052D26.5", link: "/pdfs/ST-85052D26.5.pdf" },
+  { name: "ST-85054D18", link: "/pdfs/ST-85054D18.pdf" },
+  { name: "ST-PD6^18-8S   Power Divider_en", link: "/pdfs/ST-PD6^18-8S   Power Divider_en.pdf" },
+  { name: "ST801--6080 Coaxial Switches", link: "/pdfs/ST801--6080 Coaxial Switches.pdf" },
+  { name: "ST801-Coaxial Switches", link: "/pdfs/ST801-Coaxial Switches.pdf" },
+  { name: "ST801-Coaxial Switches", link: "/pdfs/ST801-Coaxial Switches.pdf" },
+  { name: "ST10000-B Oil-cooled Attenuator", link: "/pdfs/ST10000-B Oil-cooled Attenuator.pdf" },
+  { name: "STANDARD TERMINATION-Model-ST-3.5-26.5", link: "/pdfs/STANDARD TERMINATION-Model-ST-3.5-26.5.pdf" },
+  { name: "Waveguide Pressure Inlet -ST-120MFC-SY-1", link: "/pdfs/Waveguide Pressure Inlet -ST-120MFC-SY-1.pdf" },
+  { name: "Waveguide Pressure Inlet ST-70CQBD-ST", link: "/pdfs/Waveguide Pressure Inlet ST-70CQBD-ST.pdf" },
+  { name: "Waveguide Pressure Inlet ST-120CQBD-SY", link: "/pdfs/Waveguide Pressure Inlet ST-120CQBD-SY.pdf" },
+  { name: "Waveguide Pressure Window ST-40MFC-SY-1", link: "/pdfs/Waveguide Pressure Window ST-40MFC-SY-1.pdf" },
+  { name: "Waveguide Pressure- ST-70MFC-SY-1", link: "/pdfs/Waveguide Pressure- ST-70MFC-SY-1.pdf" },
+  { name: "2C_X_16sqmm_XCMK_Screened_Cable", link: "/pdfs/2C_X_16sqmm_XCMK_Screened_Cable.pdf" },
+  { name: "2C_X_25sqmm_XCMK_Screened_Cable", link: "/pdfs/2C_X_25sqmm_XCMK_Screened_Cable.pdf" },
+  { name: "ST-0460-SMA3", link: "/pdfs/ST-0460-SMA3.pdf" },
+  { name: "ST-0460-SMA4", link: "/pdfs/ST-0460-SMA4.pdf" },
+  { name: "16sqmm_ST_Screened_Cable", link: "/pdfs/16sqmm_ST_Screened_Cable.pdf" },
+  { name: "25sqmm_ST_Screened_Cable", link: "/pdfs/25sqmm_ST_Screened_Cable.pdf" },
+  { name: "ST-6GHz High Power", link: "/pdfs/ST-6GHz High Power.pdf" },
+  { name: "ST-8000-12000-100", link: "/pdfs/ST-8000-12000-100.pdf" },
+  { name: "ST-N-6GHz High Power-6GHz High Power", link: "/pdfs/ST-N-6GHz High Power-6GHz High Power.pdf" },
+  { name: "Waveguide to Coaxial Adapter-ST0008326", link: "/pdfs/Waveguide to Coaxial Adapter-ST0008326.pdf" },
+  { name: "Waveguide to Coaxial Adapter-ST00260308", link: "/pdfs/Waveguide to Coaxial Adapter-ST00260308.pdf" },
+  { name: "Wideband EMC Benchtop Power Amplifier 0.6GHz-6GHz", link: "/pdfs/Wideband EMC Benchtop Power Amplifier 0.6GHz-6GHz.pdf" },
+  { name: "BNC Female Bulkhead Crimp Connector For RG179 Cable(D)", link: "/pdfs/BNC Female Bulkhead Crimp Connector For RG179 Cable(D).pdf" },
+  { name: "BNC Male Crimp Connector For RG179 Cable-1", link: "/pdfs/BNC Male Crimp Connector For RG179 Cable-1.pdf" },
+  { name: "BNC Male Crimp Connector For RG179 Cable", link: "/pdfs/BNC Male Crimp Connector For RG179 Cable.pdf" },
+  { name: "Handheld device", link: "/pdfs/Handheld device.pdf" },
+  { name: "Metal Chain Cap For BNC Female Connector", link: "/pdfs/Metal Chain Cap For BNC Female Connector.pdf" },
+  { name: "ST-5D2V data sheet", link: "/pdfs/ST-5D2V data sheet.pdf" },
+  { name: "ST-Horn Antenna ST-100SY20SAZJ", link: "/pdfs/ST-Horn Antenna ST-100SY20SAZJ.pdf" },
+  { name: "ST-Horn_Antenna-ST-100SY20SAZJ", link: "/pdfs/ST-Horn_Antenna-ST-100SY20SAZJ.pdf" },
+  { name: "ST-TESTING", link: "/pdfs/ST-TESTING.pdf" },
+
+
+
+
+
+
+
+
+
+
   { name: "ST-Technology  product catalog6.9", link: "/pdfs/ST-Technology  product catalog6.9.pdf" },
   { name: "LOGIC ANALAYZER", link: "/pdfs/LOGIC ANALAYZER.pdf" },
   { name: "NETWORK ANALYZER", link: "/pdfs/NETWORK ANALYZER.pdf" },
@@ -116,6 +381,67 @@ const catalogueLinks = [
   { name: "Antennas_Navigator.", link: "/pdfs/Antennas_Navigator.pdf" },
   { name: "ST60_Antennas", link: "/pdfs/ST60_Antennas.pdf" },
   { name: "Co15CAN_Kit", link: "/pdfs/Co15CAN_Kit.pdf" },
+  { name: "2.4G&5.8G Dual Band Antenna", link: "/pdfs/Datasheet/2.4G&5.8G Dual Band Antenna.pdf" },
+{ name: "100-1000M100W Module- Specification", link: "/pdfs/Datasheet/100-1000M100W Module- Specification.pdf" },
+{ name: "100W 1000-1300M Module- Specification ", link: "/pdfs/Datasheet/100W 1000-1300M Module- Specification .pdf" },
+{ name: "100W 100-200M Module- Specification ", link: "/pdfs/Datasheet/100W 100-200M Module- Specification .pdf" },
+{ name: "100W 1300-1500M Module- Specification ", link: "/pdfs/Datasheet/100W 1300-1500M Module- Specification .pdf" },
+{ name: "100W 1500-1700M Module- Specification ", link: "/pdfs/Datasheet/100W 1500-1700M Module- Specification .pdf" },
+{ name: "100W 1700-1900M Module- Specification ", link: "/pdfs/Datasheet/100W 1700-1900M Module- Specification .pdf" },
+{ name: "100W 1900-2100M Module- Specification ", link: "/pdfs/Datasheet/100W 1900-2100M Module- Specification .pdf" },
+{ name: "100W 200-300M Module- Specification ", link: "/pdfs/Datasheet/100W 200-300M Module- Specification .pdf" },
+{ name: "100W 2100-2400M Module- Specification ", link: "/pdfs/Datasheet/100W 2100-2400M Module- Specification .pdf" },
+{ name: "100W 2400-2500M Module- Specification ", link: "/pdfs/Datasheet/100W 2400-2500M Module- Specification .pdf" },
+{ name: "100W 2500-2700M Module- Specification ", link: "/pdfs/Datasheet/100W 2500-2700M Module- Specification .pdf" },
+{ name: "100W 2700-2900M Module- Specification", link: "/pdfs/Datasheet/100W 2700-2900M Module- Specification.pdf" },
+{ name: "100W 2900-3100M Module- Specification", link: "/pdfs/Datasheet/100W 2900-3100M Module- Specification.pdf" },
+{ name: "100W 300-400M Module- Specification ", link: "/pdfs/Datasheet/100W 300-400M Module- Specification .pdf" },
+{ name: "100W 3100-3300M Module- Specification", link: "/pdfs/Datasheet/100W 3100-3300M Module- Specification.pdf" },
+{ name: "100W 3300-3600M Module- Specification", link: "/pdfs/Datasheet/100W 3300-3600M Module- Specification.pdf" },
+{ name: "100W 3600-3800M Module- Specification", link: "/pdfs/Datasheet/100W 3600-3800M Module- Specification.pdf" },
+{ name: "100W 3800-4000M Module- Specification", link: "/pdfs/Datasheet/100W 3800-4000M Module- Specification.pdf" },
+{ name: "100W 4000-4200M Module- Specification ", link: "/pdfs/Datasheet/100W 4000-4200M Module- Specification .pdf" },
+{ name: "100W 400-500M Module- Specification ", link: "/pdfs/Datasheet/100W 400-500M Module- Specification .pdf" },
+{ name: "100W 4200-4400M Module- Specification", link: "/pdfs/Datasheet/100W 4200-4400M Module- Specification.pdf" },
+{ name: "100W 4400-4600M Module- Specification", link: "/pdfs/Datasheet/100W 4400-4600M Module- Specification.pdf" },
+{ name: "100W 4600-4800M Module- Specification", link: "/pdfs/Datasheet/100W 4600-4800M Module- Specification.pdf" },
+{ name: "100W 4800-5100M Module- Specification", link: "/pdfs/Datasheet/100W 4800-5100M Module- Specification.pdf" },
+{ name: "100W 500-600M Module- Specification ", link: "/pdfs/Datasheet/100W 500-600M Module- Specification .pdf" },
+{ name: "100W 5100-5300M Module- Specification", link: "/pdfs/Datasheet/100W 5100-5300M Module- Specification.pdf" },
+{ name: "100W 5300-5500M Module- Specification", link: "/pdfs/Datasheet/100W 5300-5500M Module- Specification.pdf" },
+{ name: "100W 5500-5700M Module- Specification", link: "/pdfs/Datasheet/100W 5500-5700M Module- Specification.pdf" },
+{ name: "100W 5700-5900M Module- Specification", link: "/pdfs/Datasheet/100W 5700-5900M Module- Specification.pdf" },
+{ name: "100W 5900-6100M Module- Specification", link: "/pdfs/Datasheet/100W 5900-6100M Module- Specification.pdf" },
+{ name: "100W 600-700M Module- Specification ", link: "/pdfs/Datasheet/100W 600-700M Module- Specification .pdf" },
+{ name: "100W 6100-6300M Module- Specification", link: "/pdfs/Datasheet/100W 6100-6300M Module- Specification.pdf" },
+{ name: "100W 6300-6500M Module- Specification", link: "/pdfs/Datasheet/100W 6300-6500M Module- Specification.pdf" },
+{ name: "100W 6500-6700M Module- Specification", link: "/pdfs/Datasheet/100W 6500-6700M Module- Specification.pdf" },
+{ name: "100W 6700-6900M Module- Specification", link: "/pdfs/Datasheet/100W 6700-6900M Module- Specification.pdf" },
+{ name: "100W 6900-7100M Module- Specification", link: "/pdfs/Datasheet/100W 6900-7100M Module- Specification.pdf" },
+{ name: "100W 700-840M Module- Specification ", link: "/pdfs/Datasheet/100W 700-840M Module- Specification .pdf" },
+{ name: "100W 7100-7300M Module- Specification", link: "/pdfs/Datasheet/100W 7100-7300M Module- Specification.pdf" },
+{ name: "100W 7300-7500M Module- Specification", link: "/pdfs/Datasheet/100W 7300-7500M Module- Specification.pdf" },
+{ name: "100W 840-1020M Module- Specification ", link: "/pdfs/Datasheet/100W 840-1020M Module- Specification .pdf" },
+{ name: "2.4G&5.8G Dual Band Antenna", link: "/pdfs/Datasheet/2.4G&5.8G Dual Band Antenna.pdf" },
+{ name: "300-2400M100W Module- Specification", link: "/pdfs/Datasheet/300-2400M100W Module- Specification.pdf" },
+{ name: "32V 2000-6000M 100W PA", link: "/pdfs/Datasheet/32V 2000-6000M 100W PA.pdf" },
+{ name: "698-4000 ceiling antenna", link: "/pdfs/Datasheet/698-4000 ceiling antenna.pdf" },
+{ name: "Bandpass-Filter_Specifications_Preliminary", link: "/pdfs/Datasheet/Bandpass-Filter_Specifications_Preliminary.pdf" },
+{ name: "Connector(nickel) datasheet -female", link: "/pdfs/Datasheet/Connector(nickel) datasheet -female.pdf" },
+{ name: "Connector(nickel) datesheet - male", link: "/pdfs/Datasheet/Connector(nickel) datesheet - male.pdf" },
+{ name: "DDS_TO_RF_6G_Board_Specification_V01_EN", link: "/pdfs/Datasheet/DDS_TO_RF_6G_Board_Specification_V01_EN.pdf" },
+{ name: "Handheld UAV Detection and Positioning Device", link: "/pdfs/Datasheet/Handheld UAV Detection and Positioning Device.pdf" },
+{ name: "High Performance Dish Antenna", link: "/pdfs/Datasheet/High Performance Dish Antenna.pdf" },
+{ name: "MSG9K20G-25V1.1", link: "/pdfs/Datasheet/MSG9K20G-25V1.1.pdf" },
+{ name: "Panel Antenna 698-4000V08i75B-NF", link: "/pdfs/Datasheet/Panel Antenna 698-4000V08i75B-NF.pdf" },
+{ name: "Portable suitcase Drone Detector2025", link: "/pdfs/Datasheet/Portable suitcase Drone Detector2025.pdf" },
+{ name: "RP-SMAFemale to MHF4 1.13Cable SPEC", link: "/pdfs/Datasheet/RP-SMAFemale to MHF4 1.13Cable SPEC.pdf" },
+{ name: "SDR_DDS_Solution_Design", link: "/pdfs/Datasheet/SDR_DDS_Solution_Design.pdf" },
+{ name: "ST-FLT_Datasheet", link: "/pdfs/Datasheet/ST-FLT_Datasheet.pdf" },
+{ name: "sy25 HF Conn cat", link: "/pdfs/Datasheet/sy25 HF Conn cat.pdf" },
+{ name: "ULTRA WIDEBAND SIGNAL SOURCE MODULE", link: "/pdfs/Datasheet/ULTRA WIDEBAND SIGNAL SOURCE MODULE.pdf" },
+
+
 
 
 
@@ -404,6 +730,9 @@ const catalogueLinks = [
   { name: "RG58 AWG22 Solid copper", link: "/pdfs/RG58 AWG22 Solid copper.pdf" },
   { name: "TF5000 Coaxial Fixed Termination", link: "/pdfs/TF5000 Coaxial Fixed Termination.pdf" },
   { name: "WA770 RF Cable", link: "/pdfs/WA770 RF Cable.pdf" },
+  { name: "DDS_TO_RF_6G_Board_Specification_V01_EN", link: "/pdfs/DDS_TO_RF_6G_Board_Specification_V01_EN.pdf" },
+  { name: "SDR_DDS_Solution_Design", link: "/pdfs/SDR_DDS_Solution_Design.pdf" },
+
 
   
   
@@ -428,15 +757,29 @@ const slugify = (text) =>
   text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)+/g, "");
 
 // Main Component
-const ProductCatalogue = () => {
+const ProductCatalogue = ({
+  pageTitle = "Product Catalogue",
+  pageDescription = "Browse our comprehensive collection of product catalogues.",
+  metaTitle = "Product Catalogue | Synergy Telecom",
+  routeBase = "/product-catalogue",
+  links = catalogueLinks,
+  backLabel = "Back to All Products",
+  diagramImages = [],
+  diagramTitle = "Diagram Images",
+  diagramDescription = "Browse approved diagram images for BEL documents.",
+}) => {
   const { slug } = useParams();
   const navigate = useNavigate();
   const [search, setSearch] = useState("");
   const [currentPage, setCurrentPage] = useState(1);
   const [itemsPerPage, setItemsPerPage] = useState(12);
+  const [diagramPage, setDiagramPage] = useState(1);
+  const [diagramView, setDiagramView] = useState("grid");
+  const [diagramSearch, setDiagramSearch] = useState("");
+  const [selectedImage, setSelectedImage] = useState(null);
 
   // This filter is for the main catalogue view
-  const filteredLinks = catalogueLinks.filter((item) =>
+  const filteredLinks = links.filter((item) =>
     item.name.toLowerCase().includes(search.toLowerCase())
   );
 
@@ -445,7 +788,18 @@ const ProductCatalogue = () => {
     setCurrentPage(1);
   }, [search, itemsPerPage]);
 
+  useEffect(() => {
+    setDiagramPage(1);
+  }, [diagramImages, diagramView, diagramSearch]);
+
   const totalPages = Math.max(1, Math.ceil(filteredLinks.length / itemsPerPage));
+  const diagramItemsPerPage = diagramView === "list" ? 6 : 9;
+  const filteredDiagramImages = diagramImages.filter((image) =>
+    image.title.toLowerCase().includes(diagramSearch.toLowerCase())
+  );
+  const diagramTotalPages = Math.max(1, Math.ceil(filteredDiagramImages.length / diagramItemsPerPage));
+  const diagramStartIndex = (diagramPage - 1) * diagramItemsPerPage;
+  const currentDiagramImages = filteredDiagramImages.slice(diagramStartIndex, diagramStartIndex + diagramItemsPerPage);
 
   // Helper to create page list with ellipses
   const getPageButtons = (totalPages, currentPage) => {
@@ -486,7 +840,7 @@ const ProductCatalogue = () => {
 
   // If a slug exists, we are on a single product's page.
   if (slug) {
-    const product = catalogueLinks.find((item) => slugify(item.name) === slug);
+    const product = links.find((item) => slugify(item.name) === slug);
 
     // If the product is not found, display a not-found message.
     if (!product) {
@@ -499,7 +853,7 @@ const ProductCatalogue = () => {
           <p className="mt-2 text-gray-500">The catalogue you requested does not exist.</p>
           <button
             className="mt-6 px-6 py-3 bg-blue-600 text-white font-medium rounded-lg shadow-md hover:bg-blue-700 transition"
-            onClick={() => navigate("/product-catalogue")}
+            onClick={() => navigate(routeBase)}
           >
             Back to Catalogue
           </button>
@@ -533,9 +887,9 @@ const ProductCatalogue = () => {
     <div className="mt-6">
       <button
         className="text-blue-600 hover:text-blue-800 hover:underline transition"
-        onClick={() => navigate("/product-catalogue")}
+        onClick={() => navigate(routeBase)}
       >
-        ← Back to All Products
+        ← {backLabel}
       </button>
     </div>
   </div>
@@ -548,13 +902,13 @@ const ProductCatalogue = () => {
   return (
     <div className="container mx-auto p-6">
       <Helmet>
-        <title>Product Catalogue | Synergy Telecom</title>
+        <title>{metaTitle}</title>
       </Helmet>
       {/* Search Bar and Header */}
       <div className="max-w-xl mx-auto text-center mb-12">
-        <h1 className="text-4xl font-bold text-gray-900 mb-4">Product Catalogue</h1>
+        <h1 className="text-4xl font-bold text-gray-900 mb-4">{pageTitle}</h1>
         <p className="text-lg text-gray-600">
-          Browse our comprehensive collection of product catalogues.
+          {pageDescription}
         </p>
         <div className="mt-8">
           <input
@@ -564,6 +918,18 @@ const ProductCatalogue = () => {
             onChange={(e) => setSearch(e.target.value)}
             className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
           />
+          {routeBase === "/bel-approved-products" && (
+            <div className="mt-4">
+              <a
+                href="https://www.google.com/search?q=site:panaceaticsynergy.com+BEL+Approved+Products"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center rounded-lg bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-700"
+              >
+                Search BEL Approved Products on Google
+              </a>
+            </div>
+          )}
         </div>
       </div>
 
@@ -573,7 +939,7 @@ const ProductCatalogue = () => {
           currentItems.map((item, index) => (
             <Link
               key={startIndex + index}
-              to={`/product-catalogue/${slugify(item.name)}`}
+              to={`${routeBase}/${slugify(item.name)}`}
               className="group bg-white border border-gray-200 hover:border-blue-500 rounded-lg shadow-md hover:shadow-xl p-6 flex flex-col justify-between text-center transition-transform transform hover:-translate-y-1"
             >
               {/* Icon */}
@@ -658,6 +1024,10 @@ const ProductCatalogue = () => {
               Prev
             </button>
 
+            <div className="hidden sm:flex items-center rounded-full bg-gray-100 px-3 py-1 text-sm text-gray-700">
+              Page {currentPage} of {totalPages}
+            </div>
+
             <div className="flex items-center space-x-1">
               {getPageButtons(totalPages, currentPage).map((p, idx) =>
                 p === "..." ? (
@@ -693,6 +1063,139 @@ const ProductCatalogue = () => {
               Last
             </button>
           </div>
+        </div>
+      )}
+
+      {/* Diagram Image Section */}
+      {routeBase === "/bel-approved-products" && (
+        <div className="mt-16 max-w-6xl mx-auto">
+          <div className="mb-8 text-center">
+            <h2 className="text-3xl font-bold text-gray-900">{diagramTitle}</h2>
+            <p className="mt-2 text-gray-600">{diagramDescription}</p>
+          </div>
+
+          {diagramImages.length > 0 ? (
+            <>
+              <div className="mb-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                <input
+                  type="text"
+                  value={diagramSearch}
+                  onChange={(e) => setDiagramSearch(e.target.value)}
+                  placeholder="Search image name..."
+                  className="w-full rounded-lg border border-gray-300 px-4 py-3 text-base focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-200 sm:max-w-md"
+                />
+                <div className="flex gap-2">
+                  <button
+                    onClick={() => setDiagramView("grid")}
+                    className={`rounded-full px-3 py-1.5 text-sm font-medium transition ${diagramView === "grid" ? "bg-blue-600 text-white" : "bg-gray-100 text-gray-700 hover:bg-gray-200"}`}
+                  >
+                    Grid
+                  </button>
+                  <button
+                    onClick={() => setDiagramView("list")}
+                    className={`rounded-full px-3 py-1.5 text-sm font-medium transition ${diagramView === "list" ? "bg-blue-600 text-white" : "bg-gray-100 text-gray-700 hover:bg-gray-200"}`}
+                  >
+                    List
+                  </button>
+                </div>
+              </div>
+
+              {filteredDiagramImages.length === 0 ? (
+                <div className="rounded-2xl border border-dashed border-gray-300 bg-white p-8 text-center text-sm text-gray-600">
+                  No images found for that name.
+                </div>
+              ) : diagramView === "grid" ? (
+                <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+                  {currentDiagramImages.map((image, index) => (
+                    <div
+                      key={index}
+                      onClick={() => setSelectedImage(image.src)}
+                      className="cursor-pointer group overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg"
+                    >
+                      <div className="relative h-36 overflow-hidden p-2">
+                        <img
+                          src={image.src}
+                          alt={image.title}
+                          className="object-cover w-full h-full rounded-xl border border-gray-100 transition-transform duration-300 group-hover:scale-105"
+                        />
+                        <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center text-white text-xs font-semibold">
+                          View
+                        </div>
+                      </div>
+                      <div className="px-3 pb-3 text-center">
+                        <h3 className="text-sm font-semibold text-gray-800 line-clamp-2">{image.title}</h3>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <div className="space-y-3">
+                  {currentDiagramImages.map((image, index) => (
+                    <div
+                      key={index}
+                      onClick={() => setSelectedImage(image.src)}
+                      className="flex cursor-pointer items-center gap-3 rounded-xl border border-gray-100 bg-white p-3 shadow-sm transition hover:border-blue-500 hover:shadow-md"
+                    >
+                      <img
+                        src={image.src}
+                        alt={image.title}
+                        className="h-14 w-14 flex-shrink-0 rounded-lg object-cover"
+                      />
+                      <div className="min-w-0 flex-1">
+                        <h3 className="text-sm font-semibold text-gray-800">{image.title}</h3>
+                        <p className="text-xs text-gray-500">Tap to view full image</p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              )}
+
+              {diagramTotalPages > 1 && (
+                <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-between">
+                  <div className="rounded-full bg-gray-100 px-4 py-2 text-sm font-medium text-gray-700">
+                    Page {diagramPage} of {diagramTotalPages}
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <button
+                      onClick={() => setDiagramPage((page) => Math.max(1, page - 1))}
+                      disabled={diagramPage === 1}
+                      className={`px-4 py-2 rounded-md border ${diagramPage === 1 ? "text-gray-400 border-gray-200 bg-gray-100" : "bg-white text-gray-700 border-gray-300 hover:bg-gray-50"}`}
+                    >
+                      Prev
+                    </button>
+                    <button
+                      onClick={() => setDiagramPage((page) => Math.min(diagramTotalPages, page + 1))}
+                      disabled={diagramPage === diagramTotalPages}
+                      className={`px-4 py-2 rounded-md border ${diagramPage === diagramTotalPages ? "text-gray-400 border-gray-200 bg-gray-100" : "bg-white text-gray-700 border-gray-300 hover:bg-gray-50"}`}
+                    >
+                      Next
+                    </button>
+                  </div>
+                </div>
+              )}
+            </>
+          ) : (
+            <div className="rounded-3xl border border-dashed border-gray-300 bg-white p-10 text-center shadow-sm">
+              <p className="text-lg font-semibold text-gray-900">No BEL diagram images available yet.</p>
+              <p className="mt-3 text-gray-600">
+                Add image files under <code className="rounded bg-gray-100 px-1 py-0.5">public/BEL Approved Products/DIAGRAM IMAGE</code> and refresh the page.
+              </p>
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* Modal View for Zoom */}
+      {selectedImage && (
+        <div
+          className="fixed inset-0 bg-black/80 flex items-center justify-center z-50"
+          onClick={() => setSelectedImage(null)}
+        >
+          <img
+            src={selectedImage}
+            alt="Zoomed Diagram"
+            className="max-h-[90vh] max-w-[90vw] rounded-2xl shadow-2xl"
+          />
         </div>
       )}
 
