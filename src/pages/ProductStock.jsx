@@ -8,8 +8,10 @@ const stockPdfFiles = [
 ];
 
 const stockExcelFiles = [
-  { name: "Current Product Stock", link: "/product-stock.xls" },
-  { name: "STOCK (1).xlsx", link: "/STOCK%20LIST%20PDF/STOCK%20(1).xlsx" },
+  { name: "Product Stock", link: "/product-stock.xls" },
+  { name: "UPDATED STOCK LIST.xlsx", link: "/STOCK_LIST_PDF/UPDATED%20STOCK%20LIST.xlsx" },
+  { name: "STOCK latest.xlsx", link: "/STOCK_LIST_PDF/STOCK%20latest.xlsx" },
+  { name: "STOCK (1).xlsx", link: "/STOCK_LIST_PDF/STOCK%20(1).xlsx" },
 ];
 
 const ProductStock = () => {
@@ -19,57 +21,29 @@ const ProductStock = () => {
   const [categorySearch, setCategorySearch] = useState("");
   const [date, setDate] = useState("");
   const [selectedPdf, setSelectedPdf] = useState("");
-  const [selectedExcelFile, setSelectedExcelFile] = useState(stockExcelFiles[0].link);
+  const [selectedExcel, setSelectedExcel] = useState(stockExcelFiles[0].link);
+  const [quantityLabel, setQuantityLabel] = useState("Quantity");
 
   useEffect(() => {
     const fetchExcel = async () => {
       try {
-        const response = await fetch(selectedExcelFile);
+        const response = await fetch(selectedExcel);
         if (!response.ok) {
-          throw new Error(`Failed to load Excel file: ${selectedExcelFile} (${response.status})`);
+          throw new Error(`Failed to load stock file: ${selectedExcel}`);
         }
         const arrayBuffer = await response.arrayBuffer();
         const workbook = XLSX.read(arrayBuffer, { type: "buffer" });
 
+        const firstSheet = workbook.Sheets[workbook.SheetNames[0]];
+        const firstSheetData = XLSX.utils.sheet_to_json(firstSheet, { header: 1 });
+        const firstRow = firstSheetData[0] || [];
+        const isLegacyLayout = firstRow[1]?.toString().trim().toUpperCase() === "DATE";
         const formatted = {};
-        if (selectedExcelFile === stockExcelFiles[1].link) {
-          workbook.SheetNames.forEach((sheetName) => {
-            const worksheet = workbook.Sheets[sheetName];
-            const rows = XLSX.utils.sheet_to_json(worksheet, { header: 1 });
-            const headers = rows[0] || [];
-            const normalizeHeader = (header) =>
-              header?.toString().trim().replace(/\s+/g, " ").toUpperCase();
-            const itemNameHeaderIndex = headers.findIndex((header) => normalizeHeader(header) === "ITEM NAME");
-            const nameIndex = itemNameHeaderIndex >= 0 ? itemNameHeaderIndex : 1;
-            const quantityIndex = headers.findIndex((header) => normalizeHeader(header) === "PHYSICAL QTY");
+        let parsedDate = "";
+        let nextQuantityLabel = "Quantity";
 
-            if (!headers[nameIndex]) {
-              throw new Error(`Missing item name column in sheet "${sheetName}"`);
-            }
-
-            formatted[sheetName] = rows.slice(1).reduce((items, row) => {
-              const name = row[nameIndex]?.toString().trim();
-              const quantity = quantityIndex >= 0
-                ? row[quantityIndex]?.toString().trim() || "N/A"
-                : "N/A";
-              if (name) {
-                items.push({ name, quantity: quantity.replace(/NOS/i, "").trim() });
-              }
-              return items;
-            }, []);
-          });
-          setDate("No Date Found");
-        } else {
-          const sheetName = workbook.SheetNames[0];
-          const worksheet = workbook.Sheets[sheetName];
-          const jsonData = XLSX.utils.sheet_to_json(worksheet, { header: 1 });
-
-          if (jsonData.length < 3) return;
-
-          const firstRow = jsonData[0];
+        if (isLegacyLayout) {
           const dateCell = firstRow[2];
-          let parsedDate = "";
-
           if (typeof dateCell === "number") {
             const excelEpoch = new Date(1900, 0, dateCell - 1);
             parsedDate = excelEpoch.toLocaleDateString("en-GB", {
@@ -78,14 +52,12 @@ const ProductStock = () => {
               year: "numeric",
             });
           } else {
-            parsedDate = dateCell;
+            parsedDate = dateCell || "";
           }
 
-          setDate(parsedDate || "No Date Found");
-
           let currentCategory = "";
-          for (let i = 1; i < jsonData.length; i++) {
-            const row = jsonData[i];
+          for (let i = 1; i < firstSheetData.length; i++) {
+            const row = firstSheetData[i];
             if (!row || row.length === 0) continue;
 
             const [colA, , colC] = row;
@@ -98,24 +70,73 @@ const ProductStock = () => {
 
             if (currentCategory && colA && colC) {
               formatted[currentCategory].push({
-                name: colA.trim(),
+                name: colA.toString().trim(),
                 quantity: colC.toString().replace(/NOS/i, "").trim(),
               });
             }
           }
+        } else {
+          const sheetRows = workbook.SheetNames.map((sheetName) => ({
+            sheetName,
+            rows: XLSX.utils.sheet_to_json(workbook.Sheets[sheetName], { header: 1 }),
+          }));
+          const allHeaders = sheetRows.flatMap(({ rows }) =>
+            (rows[0] || []).map((header) => header?.toString().trim().toUpperCase() || "")
+          );
+          const quantityHeaderOptions = [
+            { matches: "AVAILABLE  QUANTITY", label: "Available Quantity" },
+            { matches: "AVAILABLE QUANTITY", label: "Available Quantity" },
+            { matches: "PHYSICAL QTY", label: "Physical Quantity" },
+            { matches: "ERP QUANTITY", label: "ERP Quantity" },
+            { matches: "BALANCE", label: "Balance" },
+          ];
+          const selectedQuantityHeader = quantityHeaderOptions.find(({ matches }) =>
+            allHeaders.some((header) => header.replace(/\s+/g, " ").includes(matches.replace(/\s+/g, " ")))
+          );
+          if (selectedQuantityHeader) nextQuantityLabel = selectedQuantityHeader.label;
+
+          for (const { sheetName, rows } of sheetRows) {
+            if (rows.length < 2) continue;
+
+            const headers = (rows[0] || []).map(
+              (header) => header?.toString().trim().toUpperCase() || ""
+            );
+            const nameIndex = headers.findIndex((header) => header.includes("ITEM NAME"));
+            const resolvedNameIndex = nameIndex >= 0 ? nameIndex : 1;
+            const quantityIndex = quantityHeaderOptions
+              .map(({ matches }) => headers.findIndex((header) =>
+                header.replace(/\s+/g, " ").includes(matches.replace(/\s+/g, " "))
+              ))
+              .find((index) => index >= 0);
+
+            formatted[sheetName] = rows.slice(1).reduce((items, row) => {
+              const name = row[resolvedNameIndex]?.toString().replace(/\s+/g, " ").trim();
+              if (!name) return items;
+
+              items.push({
+                name,
+                quantity: quantityIndex === undefined
+                  ? ""
+                  : (row[quantityIndex]?.toString().replace(/NOS/i, "").trim() || ""),
+              });
+              return items;
+            }, []);
+          }
         }
 
         const allCategories = Object.keys(formatted);
+        setDate(parsedDate || "No Date Found");
         setExcelData(formatted);
         setCategories(allCategories);
         setSelectedCategory(allCategories[0] || "");
+        setQuantityLabel(nextQuantityLabel);
       } catch (err) {
-        console.error(`Error loading Excel file "${selectedExcelFile}":`, err);
+        console.error("Error loading Excel:", err);
       }
     };
 
     fetchExcel();
-  }, [selectedExcelFile]);
+  }, [selectedExcel]);
 
   const filteredCategories = categories.filter((cat) =>
     cat.toLowerCase().includes(categorySearch.toLowerCase())
@@ -187,25 +208,7 @@ const ProductStock = () => {
       </div>
 
       {/* Category Controls */}
-      <div className="grid md:grid-cols-3 gap-6 mb-12">
-        <div className="bg-white p-6 shadow-lg rounded-xl border border-gray-200">
-          <label htmlFor="stock-excel" className="block text-lg font-bold text-gray-800 mb-2">
-            📊 Select Excel File
-          </label>
-          <select
-            id="stock-excel"
-            value={selectedExcelFile}
-            onChange={(e) => setSelectedExcelFile(e.target.value)}
-            className="w-full px-4 py-3 border border-gray-300 rounded-lg text-gray-900 font-semibold focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 shadow-sm"
-          >
-            {stockExcelFiles.map((file) => (
-              <option key={file.link} value={file.link}>
-                {file.name}
-              </option>
-            ))}
-          </select>
-        </div>
-
+      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
         {/* Search Input */}
         <div className="bg-white p-6 shadow-lg rounded-xl border border-gray-200">
           <label className="block text-lg font-bold text-gray-800 mb-2">
@@ -239,6 +242,24 @@ const ProductStock = () => {
             ))}
           </select>
         </div>
+
+        <div className="bg-white p-6 shadow-lg rounded-xl border border-gray-200">
+          <label htmlFor="stock-excel" className="block text-lg font-bold text-gray-800 mb-2">
+            📊 Select Excel File
+          </label>
+          <select
+            id="stock-excel"
+            value={selectedExcel}
+            onChange={(e) => setSelectedExcel(e.target.value)}
+            className="w-full px-4 py-3 border border-gray-300 rounded-lg text-gray-900 font-semibold focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 shadow-sm"
+          >
+            {stockExcelFiles.map((file) => (
+              <option key={file.link} value={file.link}>
+                {file.name}
+              </option>
+            ))}
+          </select>
+        </div>
       </div>
 
       {/* Table */}
@@ -247,7 +268,7 @@ const ProductStock = () => {
           <thead className="bg-blue-800 text-white">
             <tr>
               <th className="text-left px-6 py-4 text-lg font-bold tracking-wide">📦 Product</th>
-              <th className="text-left px-6 py-4 text-lg font-bold tracking-wide">📊 Quantity</th>
+              <th className="text-left px-6 py-4 text-lg font-bold tracking-wide">📊 {quantityLabel}</th>
             </tr>
           </thead>
           <tbody className="text-gray-900 text-base font-medium">
