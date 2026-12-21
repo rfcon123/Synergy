@@ -9,6 +9,7 @@ const catalogueLinks = [
   { name: "Coaxial Switches ST-10926", link: "/pdfs/Coaxial Switches ST-10926.pdf" },
   { name: "SY27MAST_TRIPODS", link: "/pdfs/Datasheet3/SY27MAST_TRIPODS.pdf" },
   { name: "stock update", link: "/pdfs/Datasheet3/stock update.pdf" },
+  { name: "STOCK PDF LIST", link: "/STOCK LIST PDF/STOCK (1).pdf" },
 
   { name: "SYATMW", link: "/pdfs/Datasheet3/SYATMW.pdf" },
 
