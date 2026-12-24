@@ -12,6 +12,16 @@ const catalogueLinks = [
   { name: "STOCK PDF LIST", link: "/STOCK LIST PDF/STOCK (1).pdf" },
 
   { name: "SYATMW", link: "/pdfs/Datasheet3/SYATMW.pdf" },
+  { name: "Coaxial Circulator 900 ~ 1650 MHz series-Datasheet", link: "/pdfs/Datasheet3/Coaxial Circulator 900 ~ 1650 MHz series-Datasheet.pdf" },
+  { name: "GNSS_Antenna_Test_Report", link: "/pdfs/Datasheet3/GNSS_Antenna_Test_Report.pdf" },
+  { name: "Linearly polarized horn antenna", link: "/pdfs/Datasheet3/Linearly polarized horn antenna.pdf" },
+  { name: "N Female 25.4mm SQ Flange Connector For .141In Cable(D5)", link: "/pdfs/Datasheet3/N Female 25.4mm SQ Flange Connector For .141In Cable(D5).pdf" },
+  { name: "Panel antenna", link: "/pdfs/Datasheet3/Panel antenna.pdf" },
+  { name: "ST-1226-47 of 5OW Ku Band Block Up converters (BUCs)", link: "/pdfs/Datasheet3/ST-1226-47 of 5OW Ku Band Block Up converters (BUCs).pdf" },
+  { name: "SynthUSB3", link: "/pdfs/Datasheet3/SynthUSB3.pdf" },
+  { name: "Waveguide Bend. Part No ST-37-12-2426", link: "/pdfs/Datasheet3/Waveguide Bend. Part No ST-37-12-2426.pdf" },
+
+
 
 
 
