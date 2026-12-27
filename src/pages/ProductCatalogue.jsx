@@ -14,7 +14,6 @@ const catalogueLinks = [
   { name: "Drop in Isolator 22.5 ~ 23.5 GHz", link: "/pdfs/Datasheet3/Drop in Isolator 22.5 ~ 23.5 GHz.pdf" },
   { name: "ST12-C-6J (Male)", link: "/pdfs/Datasheet3/ST12-C-6J (Male).pdf" },
   { name: "ST12-C-6K (Female)", link: "/pdfs/Datasheet3/ST12-C-6K (Female).pdf" },
-  { name: "SYNERGY_RF_Microwave_Components_Catalog", link: "/pdfs/Datasheet3/SYNERGY_RF_Microwave_Components_Catalog.pdf" },
 
 
   { name: "SYATMW", link: "/pdfs/Datasheet3/SYATMW.pdf" },
