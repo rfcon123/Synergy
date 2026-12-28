@@ -10,6 +10,8 @@ const catalogueLinks = [
   { name: "SY27MAST_TRIPODS", link: "/pdfs/Datasheet3/SY27MAST_TRIPODS.pdf" },
   { name: "stock update", link: "/pdfs/Datasheet3/stock update.pdf" },
   { name: "STOCK PDF LIST", link: "/STOCK LIST PDF/STOCK (1).pdf" },
+  { name: "Coaxial Switches", link: "/pdfs/Datasheet3/Coaxial Switches.pdf" },
+
 
   { name: "Drop in Isolator 22.5 ~ 23.5 GHz", link: "/pdfs/Datasheet3/Drop in Isolator 22.5 ~ 23.5 GHz.pdf" },
   { name: "ST12-C-6J (Male)", link: "/pdfs/Datasheet3/ST12-C-6J (Male).pdf" },
