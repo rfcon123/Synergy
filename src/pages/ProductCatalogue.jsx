@@ -7,17 +7,21 @@ import StyledButton from "../components/StyledButton";
 const catalogueLinks = [
   { name: "6-8GHz Digital Noise Source Product Specifications", link: "/pdfs/6-8GHz Digital Noise Source Product Specifications.pdf" },
   { name: "Coaxial Switches ST-10926", link: "/pdfs/Coaxial Switches ST-10926.pdf" },
+
+  { name: "Low Noise AMPLIFIER Specification", link: "/pdfs/Datasheet3/Low Noise AMPLIFIER Specification.pdf" },
+  { name: "SYNERGY_RF_Microwave_Components_Catalog", link: "/pdfs/Datasheet3/SYNERGY_RF_Microwave_Components_Catalog.pdf" },
+  { name: "Tethered drone specification sheet", link: "/pdfs/Datasheet3/Tethered drone specification sheet.pdf" },
+
+
+
+
   { name: "SY27MAST_TRIPODS", link: "/pdfs/Datasheet3/SY27MAST_TRIPODS.pdf" },
   { name: "stock update", link: "/pdfs/Datasheet3/stock update.pdf" },
   { name: "STOCK PDF LIST", link: "/STOCK LIST PDF/STOCK (1).pdf" },
   { name: "Coaxial Switches", link: "/pdfs/Datasheet3/Coaxial Switches.pdf" },
-
-
   { name: "Drop in Isolator 22.5 ~ 23.5 GHz", link: "/pdfs/Datasheet3/Drop in Isolator 22.5 ~ 23.5 GHz.pdf" },
   { name: "ST12-C-6J (Male)", link: "/pdfs/Datasheet3/ST12-C-6J (Male).pdf" },
   { name: "ST12-C-6K (Female)", link: "/pdfs/Datasheet3/ST12-C-6K (Female).pdf" },
-
-
   { name: "SYATMW", link: "/pdfs/Datasheet3/SYATMW.pdf" },
   { name: "Coaxial Circulator 900 ~ 1650 MHz series-Datasheet", link: "/pdfs/Datasheet3/Coaxial Circulator 900 ~ 1650 MHz series-Datasheet.pdf" },
   { name: "GNSS_Antenna_Test_Report", link: "/pdfs/Datasheet3/GNSS_Antenna_Test_Report.pdf" },
